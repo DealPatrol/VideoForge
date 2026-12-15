@@ -41,3 +41,8 @@ Apply `lib/db/migrations/0001_growth_autopilot.sql` to the configured PostgreSQL
 Live publishing still requires each account owner to authorize the relevant platform app. YouTube uses OAuth 2.0 and the YouTube Data API. TikTok direct publishing requires an approved app and the `video.publish` scope; draft upload uses `video.upload`. Instagram and Facebook publishing require eligible professional/Page accounts and Meta permissions.
 
 Do not disable approval merely because credentials exist. First complete a private or draft upload on every connected platform and confirm that the final file, caption, rights, and destination account are correct.
+
+
+## Subscriber growth tips
+
+See [docs/subscriber-growth-playbook.md](docs/subscriber-growth-playbook.md) for tips on turning Shorts and TikTok viewers into subscribers, the myths and don'ts list, and a pre-publish checklist. The Growth Autopilot idea prompt asks for one soft "what's next" line after the payoff, no follow ask at the start, a series or progress number, captions that end with a question, and 3-5 topic hashtags.
